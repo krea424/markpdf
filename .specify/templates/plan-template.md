@@ -47,7 +47,10 @@
 ## Constitution Check
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- **I. High Code Quality**: Does the proposed solution adhere to established style guides and promote readable, maintainable code?
+- **II. Rigorous Testing Standards**: Does the plan include comprehensive unit, integration, and/or end-to-end tests for the new functionality?
+- **III. User Experience Consistency**: Does the feature align with the existing design system and UI/UX patterns?
+- **IV. Strict Performance Requirements**: Have performance implications been considered and benchmarked against project standards?
 
 ## Project Structure
 
@@ -208,4 +211,4 @@ ios/ or android/
 - [ ] Complexity deviations documented
 
 ---
-*Based on Constitution v2.1.1 - See `/memory/constitution.md`*
+*Based on Constitution v1.0.0 - See /.specify/memory/constitution.md*
